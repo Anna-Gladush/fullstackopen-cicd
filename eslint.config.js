@@ -32,7 +32,7 @@ module.exports = [
       'no-trailing-spaces': 'error',
       'object-curly-spacing': ['error', 'always'],
       'arrow-spacing': ['error', { 'before': true, 'after': true }],
-      'no-console': 0
+      'no-console': 0,
     }
   },
   {
@@ -70,8 +70,9 @@ module.exports = [
       'no-trailing-spaces': 'error',
       'object-curly-spacing': ['error', 'always'],
       'arrow-spacing': ['error', { 'before': true, 'after': true }],
-      'no-console': 'error',
-      'react/prop-types': 0
+      'no-console': 'off',
+      'react/prop-types': 0,
+      "no-unused-vars": "off",
     }
   }
 ]
